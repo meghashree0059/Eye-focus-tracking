@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output files
+*.csv
+
+# OS files
+.DS_Store
+
+# VS Code settings (optional)
+.vscode/
